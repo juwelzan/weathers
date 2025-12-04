@@ -5,6 +5,7 @@ class WeatrherModel {
   final int isDay;
   final int humidity;
   final String visibility;
+  final Hourly hourly;
 
   WeatrherModel({
     required this.temperature,
@@ -13,6 +14,7 @@ class WeatrherModel {
     required this.isDay,
     required this.humidity,
     required this.visibility,
+    required this.hourly,
   });
 }
 
